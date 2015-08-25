@@ -20,6 +20,8 @@ Everyday readers - people who likes reading and want to record interesting and u
 
 ## What is it?  
 
+###Overview
+
 It is responsive web application to be able from any device to write down notes as quick as possible.
 
 It shall consist of next parts:
