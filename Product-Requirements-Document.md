@@ -19,3 +19,11 @@ Everyday readers - people who likes reading and want to record interesting and u
 4. Actively reading, write down your reviews about the subject
 
 ## What is it?  
+
+It is responsive web application to be able from any device to write down notes as quick as possible.
+
+It shall consist of next parts:
+* Authentication - to be able to register itself, login into the portal and logoff. In case of forgetting password it shall support generation new password which will be send to the mail.
+* Maintain contents - create, view, update and delete record about the book. Also for book it shall support creating, viewing, updating and deleting notes.
+* Profile - reader shall be able to view and update its profile data.
+* Administrate readers - Admin type of users shall be able to maintain users in the system by being able to update and delete their profile data.
