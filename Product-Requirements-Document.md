@@ -29,3 +29,10 @@ It shall consist of next parts:
 * Maintain contents - create, view, update and delete record about the book. Also for book it shall support creating, viewing, updating and deleting notes.
 * Profile - reader shall be able to view and update its profile data.
 * Administrate readers - Admin type of users shall be able to maintain users in the system by being able to update and delete their profile data.
+
+### User Types
+
+* Readers - people that have registered and can maintain their data about read books.
+* Admins - apart of functionalities which has reader is haa ability to administrate other users.
+
+
