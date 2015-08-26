@@ -1,6 +1,6 @@
 
 # MyBooks
-Place to put your thoughts you learnt from books
+Place to collect your precious thoughts you gain from books
 
 
 
@@ -258,4 +258,3 @@ System Role: [Common, Admin]
 
 **5.5 Delete a Reader** - Deletes the chosen reader and all his contents. Clicking “Delete” button on “Reader View” page shall display confirmation dialog for deletion. After successfully deletion it shall lead to list of readers on “List of Reader” page without deleted one.
  
-
