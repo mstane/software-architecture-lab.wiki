@@ -63,6 +63,7 @@ It shall consist of next parts:
 #### 3 Books' data manipulation
 
 **3.1 List of Read Books** - Displays list of read book. It shall be pageable. Clicking on Books link from the main menu shall lead to this page.
+* Button: Add a Book
 * Display table with columns: Title, Author
 
 **3.2 View an Entry for a Read Book** - Displays the data for the read book. Selecting a book for the list of read books shall lead to this page.
@@ -81,33 +82,110 @@ Title – book title
 
 Author – author of the book
 
-URL – an URL of the site which contains more information about the book 
-
 Genre – genre of the read book.
 
 Start Reading Date – the date when user started to read the book
 
 End Reading Date – the date when user started to read the book
 
+Rating - readers rating of the book.
+
 Review – user's opinion and general note about the book.
 
-* List of notes – a list with one column contained title of a note.
+* List of notes – a list with one column with title of a note.
 
 
-**3.3 Create an Entry for a Read Book**
+**3.3 Create an Entry for a Read Book** - Creates description data for a read book. At first it displays empty fields to fill. "Add a Book" button on "List of Read Books" page shall lead to here.
 
-**3.4 Edit an Entry for a Read Book**
+* Button: 
 
-**3.5 Delete a Book**
+Save - action to save new data. If data validations are corrected it shall lead to view page of this book. 
 
-**3.6 View a Note**
+Reset - clear all fields.
 
-**3.7 Edit a Note**
+* Inputs:
 
-**3.8 Delete a Note**
+Title – book title
 
-**3.9 Search Content**
+Author – author of the book
 
+Genre – [Comedy, Drama, Epic, Erotic, Lyric, Mythopoeia, Nonsense, Other, Romance, Satire, Tragedy, Tragicomedy]
+
+Rating - readers rating of the book.
+
+Start Reading Date – the date when user started to read the book
+
+End Reading Date – the date when user started to read the book
+
+Review – user's opinion and general note about the book
+
+**3.4 Edit an Entry for a Read Book** - Edit the description data for a read book. Selecting a book for the list of read books shall lead to here. Displays form filled with data for selected read book.
+
+* Buttons:
+
+Edit Book - lead to Edit Book page. If data validations are corrected it shall lead to view page of this book. 
+
+Delete - shows confirmation dialog for deleting current book.
+
+New Note - lead to New Note page.
+
+* Inputs:
+
+Title – book title
+
+Author – author of the book
+
+Genre – [Comedy, Drama, Epic, Erotic, Lyric, Mythopoeia, Nonsense, Other, Romance, Satire, Tragedy, Tragicomedy]
+
+Rating - readers rating of the book.
+
+Start Reading Date – the date when user started to read the book
+
+End Reading Date – the date when user started to read the book
+
+Review – user's opinion and general note about the book
+
+**3.5 Delete a Book** - Deletes the record for the book. Clicking “Delete Book” on “Book View” page it shall show confirmation dialog for deletion. After successfully executed deletion it shall lead to list of read books without deleted one. This shell also delete all its notes.
+
+**3.6 View a Note** - Displays the data for the note. Selecting a note from the list of notes on “View Book” page lead to here.
+
+* Buttons:
+
+Edit – clicking on the button shall lead to edit note form
+
+Delete – action for deleting the note
+
+* Fields for the note:
+
+Title
+
+Content
+
+**3.7 Edit a Note** - updates the data for the note. Clicking the button “Edit” from “View Note” page lead to here. Displays form filled with data for the note.
+
+* Button
+
+Save - action to save updated data. Shows the view page of the note with information about successfully executed the action.
+
+* Input:
+
+Title – note title
+
+Content – note content 
+
+**3.8 Delete a Note** - deletes the note. Clicking “Delete” button on “Note View” page shall confirmation dialog for deletion. After successfully deletion it shall lead to list of notes on “View Book” page without deleted one.
+
+**3.9 Search Content** - searching contents of read books and its notes by keyword outputs mixed list of books data and notes listed by relevance. Clicking link “Books” from the main menu shell lead to here. It searches contents in following fields in:
+* Books: Title, Author and Review
+* Notes: Title and Content
+
+* Button
+
+Search to trigger the action
+
+* Input
+
+Keyword
 
 #### 4 Profile Part
 
