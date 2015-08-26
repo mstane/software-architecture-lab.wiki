@@ -189,18 +189,66 @@ Keyword
 
 #### 4 Profile Part
 
-**4.1 View own Profile**
+**4.1 View own Profile** - displays data for the reader's profile. Clicking “My Profile” from the main menu shall lead here.
 
-**4.2 Edit own Profile**
+* Button
+
+Edit – shall lead to edit the profile form
+
+* Fields: First Name, Last Name, Username, Email
+
+**4.2 Edit own Profile** - updates reader's profile. Clicking the button “Edit” from “My Profile” page lead to here. Displays form filled with data for the reader. 
+
+* Button:
+
+Save - action to save new data. If data validations are corrected it shall lead to "My Profile" page of updated record for the book. 
+
+* Inputs: First Name, Last Name, Username, Email, Password, Confirm Password
 
 #### 5 Administration Part
 
-**5.1 List of Readers**
+**5.1 List of Readers** - displays list of all readers in a form of table. Clicking on "Admin" item on the main menu shall lead to here.
 
-**5.2 Search Readers**
+* Button:
 
-**5.3 View a Reader**
+Search - lead to search page.
 
-**5.4 Edit a Reader**
+*  The table shall have columns: First Name, Last Name, Username, Email.
 
-**5.5 Delete a Reader**
+**5.2 Search Readers** - Search readers by keyword. It searches contents from the following fields from readers: username, firstName, lastName and email. It yields list of readers that contains the word listed by relevance. Clicking link “Search” button from “List of Readers” page lead here.
+
+* Button: 
+
+Search  - trigger the search action
+
+* Input:
+
+Keyword - part of the word to search.
+
+**5.3 View a Reader** - Displays the data for the reader. Selecting a reader from “List of Readers” or "Search Readers" page lead to here.
+
+* Buttons:
+
+Edit – clicking on the button shall lead to edit reader form
+
+Delete – action for deleting the reader
+
+* Fields to display: First Name, Last Name, Username, Email, System Role
+
+**5.4 Edit a Reader** - updates the data for the reader. Clicking the button “Edit” on “Reader View” page shall lead here. Displays Form filled with data for the reader. 
+
+* Button
+
+Save - action to save updated data. If data validations are corrected it shall lead to "Reader View" page of updated record for the reader with a message with successfully notification.
+
+* Inputs
+
+First Name
+Last Name
+Username
+Email
+System Role: [Common, Admin]
+
+**5.5 Delete a Reader** - Deletes the chosen reader and all his contents. Clicking “Delete” button on “Reader View” page shall display confirmation dialog for deletion. After successfully deletion it shall lead to list of readers on “List of Reader” page without deleted one.
+ 
+
