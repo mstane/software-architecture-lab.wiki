@@ -45,11 +45,17 @@ It shall consist of next parts:
 
 #### 1 Home Page
 
+![Home Page (user logged out) mockup screenshot](https://raw.githubusercontent.com/mstane/lab/master/docs/mockups/Home-Page-user-logged-out.png)
+
 **1.1 Home Page (user logged out)** - shows Login and Registration links in the main menu with welcome message in the body
+
+![Home Page (user logged in) mockup screenshot](https://raw.githubusercontent.com/mstane/lab/master/docs/mockups/Home-Page-user-logged-in.png)
 
 **1.2 Home Page (user logged in)** - shows Books, My Profile, Log Out links in the main menu with welcome message for the logged user in the body. That shall be the content throughout the application. In the case of Admin, it shall have an extra link named Admin.
 
 #### 2 Authentication Part
+
+![Login Page mockup screenshot](https://raw.githubusercontent.com/mstane/lab/master/docs/mockups/LoginPage.png)
 
 **2.1 Login Page** - for authentication with credentials obtained with self registration. 
 
