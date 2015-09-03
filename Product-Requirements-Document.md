@@ -59,13 +59,13 @@ It shall consist of next parts:
 
 **2.1 Login Page** - for authentication with credentials obtained with self registration. 
 
-* Inputs: Username, Password and Remember Me fields. 
+* Inputs: Email, Password and Remember Me fields. 
 * Link: Forgotten Password
 
 ![Registration Page mockup screenshot](https://raw.githubusercontent.com/mstane/lab/master/docs/mockups/RegistrationPage.png)
 
 **2.2 Registration Page** - for introducing data about user.
-* Inputs: First Name, Last Name, Username, Email, Password, Confirm Password
+* Inputs: Username (to be used as system display name), Email(to be used as system user identifier), Password, Confirm Password
 * Actions: Save, Reset
 
 **2.3 Log Out** - for logged user in the main menu last link is Logout link to execute logout action and take to the home page.
@@ -241,7 +241,7 @@ Keyword
 
 Edit – shall lead to edit the profile form
 
-* Fields: First Name, Last Name, Username, Email
+* Fields: Username, Email
 
 
 
@@ -253,7 +253,7 @@ Edit – shall lead to edit the profile form
 
 Save - action to save new data. If data validations are corrected it shall lead to "My Profile" page of updated record for the book. 
 
-* Inputs: First Name, Last Name, Username, Email, Password, Confirm Password
+* Inputs: Username, Email, Password, Confirm Password
 
 #### 5 Administration Part
 
@@ -265,13 +265,13 @@ Save - action to save new data. If data validations are corrected it shall lead 
 
 Search - lead to search page.
 
-*  The table shall have columns: First Name, Last Name, Username, Email.
+*  The table shall have columns: Username, Email.
 
 
 
 ![Search Readers Page mockup screenshot](https://raw.githubusercontent.com/mstane/lab/master/docs/mockups/ReaderSearch.png)
 
-**5.2 Search Readers** - Search readers by keyword. It searches contents from the following fields from readers: username, firstName, lastName and email. It yields list of readers that contains the word listed by relevance. Clicking link “Search” button from “List of Readers” page lead here.
+**5.2 Search Readers** - Search readers by keyword. It searches contents from the following fields from readers: username and email. It yields list of readers that contains the word listed by relevance. Clicking link “Search” button from “List of Readers” page lead here.
 
 * Button: 
 
@@ -293,7 +293,7 @@ Edit – clicking on the button shall lead to edit reader form
 
 Delete – action for deleting the reader
 
-* Fields to display: First Name, Last Name, Username, Email, System Role
+* Fields to display: Username, Email, System Role
 
 
 
