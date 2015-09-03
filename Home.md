@@ -5,7 +5,7 @@ This foundation offers you environment to get quality feedback in short time in 
 * comparison of solution
 * optimization process
 * introducing new libraries in the project
-* refactoring and restructuring
+* code refactoring and restructuring
 * the way to keep track of challenges you had faced with
 
 Most recent implementation is deployed on [Heroku platform](https://mybookscloud.herokuapp.com/) and the source is [here](https://github.com/mstane/lab/tree/master/mybooks3).
