@@ -1,6 +1,6 @@
 # Design Software Architecture Research #
 
-Most recent implementation is deployed on [Heroku platform](https://mybookscloud.herokuapp.com/) and its source is [here](https://github.com/mstane/software-architecture-lab/tree/master).
+Most recent implementation is deployed on [Heroku platform](https://mybookscloud.herokuapp.com/) and its source is [here](https://github.com/mstane/software-architecture-lab).
 
 ## Introduction ##
 
@@ -10,7 +10,7 @@ This is wiki home page for [Design Software Architecture Research repository](ht
 
  - [Branch gwt](https://github.com/mstane/software-architecture-lab/tree/gwt): GWT, MGWT, MVP, Guice, GIN, JPA, EclipseLink, EasyMock, Maven
  - [Branch spring-jsp](https://github.com/mstane/software-architecture-lab/tree/spring-jsp): Spring MVC, JSP, JPA, Hibernate, Maven
- - [Master Branch angular-spring](https://github.com/mstane/software-architecture-lab/tree/master/): Spring MVC, Spring Boot, JPA, Hibernate, AngularJS, Bootstrap, Maven
+ - [Master Branch angular-spring](https://github.com/mstane/software-architecture-lab): Spring MVC, Spring Boot, JPA, Hibernate, AngularJS, Bootstrap, Maven
  - [Branch mongodb](https://github.com/mstane/software-architecture-lab/tree/mongodb): Spring MVC, Spring Boot, MongoDB, AngularJS, Bootstrap, Maven
 
 ## Purpose ##
